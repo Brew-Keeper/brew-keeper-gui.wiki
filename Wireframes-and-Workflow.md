@@ -1,1 +1,1 @@
-![Workflow](https://files.slack.com/files-pri/T09R1TK9Q-F0DJH80A1/brew_lab.png)
+[Workflow Picture](https://files.slack.com/files-pri/T09R1TK9Q-F0DJH80A1/brew_lab.png)
