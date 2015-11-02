@@ -1,5 +1,8 @@
+###### Workflow
+
 [Workflow Picture](https://files.slack.com/files-pri/T09R1TK9Q-F0DJH80A1/brew_lab.png)
 
+###### Wireframes
 
 [public_page-visitor-mobile_view](https://tiydurham.slack.com/files/shayhall/F0DKC0KJT/bk-public_page-visitor-mobile_view.png)
 
