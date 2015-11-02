@@ -4,13 +4,13 @@
 
 ###### Wireframes
 
-[public_page-visitor-mobile](https://tiydurham.slack.com/files/shayhall/F0DKC0KJT/bk-public_page-visitor-mobile_view.png)
+[visitor-public_page-mobile](https://tiydurham.slack.com/files/shayhall/F0DKC0KJT/bk-public_page-visitor-mobile_view.png)
 
-[public_page-visitor-desktop](https://tiydurham.slack.com/files/shayhall/F0DKC18NB/bk-public_page-visitor-desktop_view.png)
+[visitor-public_page-desktop](https://tiydurham.slack.com/files/shayhall/F0DKC18NB/bk-public_page-visitor-desktop_view.png)
 
-[public_page-user-mobile](https://tiydurham.slack.com/files/shayhall/F0DKFBUH0/bk-public_page-user-mobile.png)
+[user-public_page-mobile](https://tiydurham.slack.com/files/shayhall/F0DKFBUH0/bk-public_page-user-mobile.png)
 
-[public-page-user-desktop](https://tiydurham.slack.com/files/shayhall/F0DK8HGG4/bk-public-page-user-desktop.png)
+[user-public-page-desktop](https://tiydurham.slack.com/files/shayhall/F0DK8HGG4/bk-public-page-user-desktop.png)
 
 [user_page-mobile](https://tiydurham.slack.com/files/shayhall/F0DKFN3U0/bk-user_page-mobile_view.png)
 
