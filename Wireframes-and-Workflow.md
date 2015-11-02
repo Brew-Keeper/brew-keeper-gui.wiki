@@ -29,10 +29,10 @@
 
 [user-user_brewit-desktop](https://tiydurham.slack.com/files/shayhall/F0DKJ731U/bk-user-user_brewit-desktop_view.png)
 
-[user-public_brewit-mobile]()
+[user-public_brewit-mobile](https://tiydurham.slack.com/files/shayhall/F0DKKMRL0/bk-user-public_brewit-mobile_view.png)
 
-[user-public_brewit-desktop]()
+[user-public_brewit-desktop](https://tiydurham.slack.com/files/shayhall/F0DKCL7QU/bk-user-public_brewit-desktop.png)
 
-[visitor-public_brewit-mobile]()
+[visitor-public_brewit-mobile](https://tiydurham.slack.com/files/shayhall/F0DKJUBHD/bk-visitor-public_brewit-mobile_view.png)
 
-[visitor-public_brewit-desktop]()
+[visitor-public_brewit-desktop](https://tiydurham.slack.com/files/shayhall/F0DKKLH4J/bk-visitor-public_brewit-desktop_view.png)
