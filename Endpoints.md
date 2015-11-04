@@ -1,1 +1,3 @@
-Here are the endpoints for the project... when we get them, that is.
+Here are the docs for the endpoints:
+
+https://brew-keeper-api.herokuapp.com/docs/
